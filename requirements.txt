@@ -1,0 +1,8 @@
+onnxruntime 
+onnx 
+numpy 
+opencv-python 
+pillow 
+gradio 
+huggingface_hub 
+matplotlib
